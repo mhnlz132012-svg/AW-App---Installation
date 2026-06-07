@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AW App Downloads</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      padding: 15px 25px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 220px;
+    }
+
+    .windows { background: #0078D7; color: white; }
+    .android { background: #3DDC84; color: black; }
+    .mac { background: #999999; color: black; }
+
+    .btn:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Download AW App</h1>
+
+  <button class="btn windows" onclick="download('exe')">
+    ⬇ Windows (.exe)
+  </button>
+
+  <button class="btn android" onclick="download('apk')">
+    🤖 Android (.apk)
+  </button>
+
+  <button class="btn mac" onclick="download('dmg')">
+    🍎 Mac (.dmg)
+  </button>
+
+  <script>
+    function download(type) {
+
+      const links = {
+        exe: "PASTE_YOUR_EXE_LINK_HERE",
+        apk: "PASTE_YOUR_APK_LINK_HERE",
+        dmg: "PASTE_YOUR_DMG_LINK_HERE"
+      };
+
+      window.location.href = links[type];
+    }
+  </script>
+
+</body>
+</html>
